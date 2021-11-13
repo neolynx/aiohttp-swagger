@@ -1,3 +1,9 @@
+aiohttp-swagger (1.0.8-4) stretch; urgency=medium
+
+  * bump version 1.0.8-4
+
+ -- André Roth <neolynx@gmail.com>  Sat, 13 Nov 2021 21:56:56 +0000
+
 aiohttp-swagger (1.0.8-3) stretch; urgency=medium
 
   * build for molior 1.4
