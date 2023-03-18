@@ -1,3 +1,9 @@
+aiohttp-swagger (1.0.8-6) stretch; urgency=medium
+
+  * build for 1.5
+
+ -- André Roth <andre.roth@roche.com>  Sat, 18 Mar 2023 15:43:29 +0100
+
 aiohttp-swagger (1.0.8-5) stretch; urgency=medium
 
   * bump version 1.0.8-5
