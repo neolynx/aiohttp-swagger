@@ -9,7 +9,7 @@ from jinja2 import Environment, BaseLoader
 
 try:
     import ujson as json
-except ImportError: # pragma: no cover
+except ImportError:  # pragma: no cover
     import json
 
 
@@ -55,6 +55,7 @@ def _build_doc_from_func_doc(route):
             return {}
         out.update(_extract_swagger_docs(end_point_doc, method=str(route.method).lower()))
     return out
+
 
 def _get_method_names_for_handler(route):
     # Return all valid method names in handler if the method is *,

@@ -1,4 +1,3 @@
-import asyncio
 from os.path import abspath, dirname, join
 from types import FunctionType
 
