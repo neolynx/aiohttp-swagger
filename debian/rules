@@ -8,3 +8,4 @@ export PYBUILD_NAME = aiohttp-swagger
 	dh $@ --with python3 --buildsystem=pybuild
 
 override_dh_auto_test:
+	flake8 aiohttp_swagger

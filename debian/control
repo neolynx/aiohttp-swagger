@@ -2,7 +2,7 @@ Source: aiohttp-swagger
 Maintainer: Daniel Garcia <cr0hn@cr0hn.com>
 Section: python
 Priority: optional
-Build-Depends: debhelper (>= 7), dh-python, python3-setuptools, python3-all, git
+Build-Depends: debhelper (>= 7), dh-python, python3-setuptools, python3-all, git, flake8
 Standards-Version: 3.9.7
 
 Package: python3-aiohttp-swagger
