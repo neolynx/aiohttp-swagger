@@ -1,3 +1,29 @@
+aiohttp-swagger (1.0.15-molior1) stretch; urgency=medium
+
+  * fix flake8 errors
+  * debian: add flake8 test
+  * aiohttp-swagger: release 1.0.8-6
+  * build for 1.5
+  * aiohttp-swagger: release 1.0.8-5
+  * aiohttp-swagger: release 1.0.8-4
+  * build for bullseye
+  * aiohttp-swagger: release 1.0.8-3
+  * build for molior 1.4
+  * aiohttp-swagger: release 1.0.8-2
+  * build for molior 1.4.0
+  * aiohttp-swagger: release 1.0.8-1
+  * build for stretch and buster
+  * debianize
+  * fix - add long description content typ
+  * removed - travis integration add - GitHub Actions integration for
+    deploying to Pypi
+  * Update setup.py
+  * Merge pull request #101 from timway/requirements-updates
+  * Include More Versions In The Dependencies
+  * ...
+
+ -- André Roth <andre.roth@roche.com>  Sun, 18 Jun 2023 13:53:33 +0200
+
 aiohttp-swagger (1.0.8-6) stretch; urgency=medium
 
   * build for 1.5
